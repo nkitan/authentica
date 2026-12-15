@@ -38,6 +38,37 @@ The app uses military grade encryption to protect your accounts. The secret keys
   
 ![build workflow status](https://github.com/nkitan/authentica/actions/workflows/gradle.yml/badge.svg)
 
+## Project Structure
+
+```
+app/
+├── build.gradle                 # Android app module (applicationId: an.kit.authentica)
+└── src/
+    ├── main/java/an/kit/authentica/
+    │   ├── MainActivity.java    # Account list / main screen
+    │   ├── TOTPHelper.java      # TOTP code generation
+    │   ├── EncryptionHelper.java
+    │   ├── SecretKeyWrapper.java
+    │   └── Entry.java / EntriesAdapter.java
+    └── main/res/                # Layouts, drawables, values (incl. themes)
+build.gradle                     # Top-level Gradle build
+gradlew                          # Gradle wrapper
+settings.gradle
+```
+
+## Development
+
+Build, test and lint with the Gradle wrapper (requires the Android SDK;
+open the project in Android Studio for device/emulator runs):
+
+```bash
+chmod +x gradlew
+./gradlew build                 # Assemble + check
+./gradlew test                  # Unit tests
+./gradlew connectedAndroidTest  # Instrumented tests (device/emulator required)
+./gradlew lint                  # Android lint
+```
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
