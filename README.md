@@ -4,6 +4,12 @@ This is a simple and transparently secure two-factor authentication app written 
 ## Getting Started
 To use this app, you can clone the repository and open it in Android Studio. The app is built with Gradle, so you can easily run it on an Android device or emulator.
 
+> **SDK note:** `app/build.gradle` pins `compileSdkVersion 29`,
+> `buildToolsVersion "30.0.3"`, Android Gradle Plugin 4.1.2 and Gradle 6.5,
+> so the machine needs the Android 29 platform and build-tools 30.0.3
+> installed (Android Studio's SDK Manager can add them); a machine with
+> only a current SDK platform will not build this project as-is.
+
 ```bash
 git clone https://github.com/nkitan/authentica.git
 cd authentica
