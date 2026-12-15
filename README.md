@@ -37,3 +37,7 @@ The app uses the widely used TOTP algorithm to generate one-time codes.
 The app uses military grade encryption to protect your accounts. The secret keys are stored in the app's encrypted database which is protected by a master password that you create when you first use the app.  
   
 ![build workflow status](https://github.com/nkitan/authentica/actions/workflows/gradle.yml/badge.svg)
+
+## License
+
+MIT — see [LICENSE](LICENSE).
