@@ -1,21 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight">
-        <!-- Customize your theme here. -->
+    <style name="AppTheme" parent="Theme.Material3.DayNight">
         <item name="colorPrimary">@color/colorPrimary_dark</item>
-        <item name="android:statusBarColor">@color/colorPrimary_dark</item>
+        <item name="colorOnPrimary">@color/tint_dark</item>
         <item name="colorPrimaryDark">@color/colorPrimaryDark_dark</item>
         <item name="colorAccent">@color/colorAccent_dark</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorOnSurface">@color/colorPrimaryDark_dark</item>
+        <item name="android:colorBackground">@color/background_dark</item>
         <item name="background">@color/background_dark</item>
         <item name="backgroundTint">@color/backgroundtint_dark</item>
         <item name="tint">@color/tint_dark</item>
+        <item name="android:statusBarColor">@color/background_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
     </style>
 
     <style name="AppTheme.NoActionBar" parent="AppTheme">
         <item name="windowActionBar">false</item>
         <item name="windowNoTitle">true</item>
         <item name="android:windowDrawsSystemBarBackgrounds">true</item>
-        <item name="android:statusBarColor">@color/colorPrimary_dark</item>
         <item name="windowActionModeOverlay">true</item>
     </style>
 </resources>
